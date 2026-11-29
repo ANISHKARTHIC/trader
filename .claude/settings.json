@@ -1,0 +1,36 @@
+{
+  "permissions": {
+    "deny": [
+      "mcp__kite__place_order",
+      "mcp__kite__modify_order",
+      "mcp__kite__cancel_order",
+      "mcp__kite__place_gtt_order",
+      "mcp__kite__modify_gtt_order",
+      "mcp__kite__delete_gtt_order",
+      "mcp__alpaca__*",
+      "Read(./.env*)"
+    ],
+    "allow": [
+      "mcp__kite__get_profile",
+      "mcp__kite__get_quotes",
+      "mcp__kite__get_ltp",
+      "mcp__kite__get_ohlc",
+      "mcp__kite__get_historical_data",
+      "mcp__kite__search_instruments",
+      "mcp__kite__get_holdings",
+      "mcp__kite__get_positions",
+      "mcp__kite__get_margins",
+      "mcp__kite__get_orders",
+      "mcp__kite__get_order_history",
+      "mcp__kite__get_trades",
+      "mcp__kite__get_order_trades",
+      "mcp__kite__get_gtts",
+      "mcp__kite__get_mf_holdings",
+      "Bash(python3 -m in_trader.cli:*)",
+      "Bash(python3 -m unittest discover -s tests:*)"
+    ]
+  },
+  "env": {
+    "IN_CONFIG": "config/in_config.intraday.json"
+  }
+}

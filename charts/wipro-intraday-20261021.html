@@ -1,0 +1,91 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>WIPRO Intraday Chart</title><style>
+:root{--bg:#fff;--ink:#1a1a1a;--ink2:#555;--grid:#e6e6e6;--up:#0b6e4f;--dn:#b3261e;--vol:#c9c9c9;--t:#0b6e4f;--e:#1a5fb4;--s:#b3261e;--x:#8a6d00}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#16181c;--ink:#ececec;--ink2:#a8a8a8;--grid:#2c2f35;--up:#4cc38a;--dn:#ff7b72;--vol:#4a4d54;--t:#4cc38a;--e:#79b8ff;--s:#ff7b72;--x:#e3b341}}
+body{margin:0;padding:16px;background:var(--bg);color:var(--ink);font:14px/1.5 system-ui,sans-serif}
+h1{font-size:18px;margin:0 0 4px}p{margin:4px 0;color:var(--ink2);max-width:62em}
+svg{width:100%;max-width:980px;height:auto;display:block;margin-top:12px}
+.grid{stroke:var(--grid);stroke-width:1}.ax{fill:var(--ink2);font-size:11px}.lt{fill:var(--ink);font-size:11px}
+.lv{stroke-width:1.5;stroke-dasharray:6 4}.lv.t{stroke:var(--t)}.lv.e{stroke:var(--e)}.lv.s{stroke:var(--s)}.lv.x{stroke:var(--x)}
+.c line{stroke-width:1.5}.c.up line{stroke:var(--up)}.c.up rect{fill:var(--bg);stroke:var(--up);stroke-width:1.5}
+.c.dn line{stroke:var(--dn)}.c.dn rect{fill:var(--dn);stroke:var(--dn)}.vol{fill:var(--vol)}
+table{border-collapse:collapse;margin-top:12px}td,th{border:1px solid var(--grid);padding:4px 10px;text-align:left}
+</style></head><body>
+<h1>WIPRO 5-minute candles, 21 Oct 2026 (to 11:15 IST)</h1>
+<p>Hollow candle = closed up, solid = closed down. Hover a candle for OHLC and volume. Data: Zerodha Kite MCP (read-only). Not investment advice.</p>
+<svg viewBox="0 0 980 520" role="img" aria-label="WIPRO 5 minute candlestick chart with entry, stop, target and trigger levels">
+<line class="grid" x1="56" x2="790" y1="359.1" y2="359.1"/><text class="ax" x="48" y="363.1" text-anchor="end">187.00</text>
+<line class="grid" x1="56" x2="790" y1="306.7" y2="306.7"/><text class="ax" x="48" y="310.7" text-anchor="end">187.50</text>
+<line class="grid" x1="56" x2="790" y1="254.4" y2="254.4"/><text class="ax" x="48" y="258.4" text-anchor="end">188.00</text>
+<line class="grid" x1="56" x2="790" y1="202.0" y2="202.0"/><text class="ax" x="48" y="206.0" text-anchor="end">188.50</text>
+<line class="grid" x1="56" x2="790" y1="149.6" y2="149.6"/><text class="ax" x="48" y="153.6" text-anchor="end">189.00</text>
+<line class="grid" x1="56" x2="790" y1="97.3" y2="97.3"/><text class="ax" x="48" y="101.3" text-anchor="end">189.50</text>
+<line class="grid" x1="56" x2="790" y1="44.9" y2="44.9"/><text class="ax" x="48" y="48.9" text-anchor="end">190.00</text>
+<line class="grid" x1="56" x2="790" y1="-7.4" y2="-7.4"/><text class="ax" x="48" y="-3.4" text-anchor="end">190.50</text>
+<line class="lv t" x1="56" x2="790" y1="97.3" y2="97.3"/><text class="lt" x="798" y="101.3">Target 189.50 (near day high)</text>
+<line class="lv e" x1="56" x2="790" y1="254.4" y2="254.4"/><text class="lt" x="798" y="258.4">Entry zone 188.00 (support retest)</text>
+<line class="lv s" x1="56" x2="790" y1="338.1" y2="338.1"/><text class="lt" x="798" y="342.1">Stop 187.20</text>
+<line class="lv x" x1="56" x2="790" y1="60.6" y2="60.6"/><text class="lt" x="798" y="64.6">Breakout trigger 189.85 (not met)</text>
+<g class="c up"><title>09:15  O 183.99 H 188.99 L 183.72 C 188.61  Vol 2,796,090</title><line x1="70.7" x2="70.7" y1="150.7" y2="702.5"/><rect x="62.6" y="190.5" width="16.1" height="483.7"/></g>
+<rect class="vol" x="62.6" y="436.0" width="16.1" height="60.0"/>
+<text class="ax" x="70.7" y="514" text-anchor="middle">09:15</text>
+<g class="c up"><title>09:20  O 188.61 H 189.38 L 188.26 C 189  Vol 2,160,321</title><line x1="100.0" x2="100.0" y1="109.9" y2="227.1"/><rect x="92.0" y="149.6" width="16.1" height="40.8"/></g>
+<rect class="vol" x="92.0" y="449.6" width="16.1" height="46.4"/>
+<g class="c dn"><title>09:25  O 188.94 H 189.12 L 187.27 C 188  Vol 1,994,918</title><line x1="129.4" x2="129.4" y1="137.1" y2="330.8"/><rect x="121.3" y="155.9" width="16.1" height="98.4"/></g>
+<rect class="vol" x="121.3" y="453.2" width="16.1" height="42.8"/>
+<g class="c up"><title>09:30  O 188 H 188.75 L 188 C 188.65  Vol 1,216,828</title><line x1="158.8" x2="158.8" y1="175.8" y2="254.4"/><rect x="150.7" y="186.3" width="16.1" height="68.1"/></g>
+<rect class="vol" x="150.7" y="469.9" width="16.1" height="26.1"/>
+<g class="c dn"><title>09:35  O 188.59 H 188.8 L 188.36 C 188.51  Vol 815,930</title><line x1="188.1" x2="188.1" y1="170.6" y2="216.7"/><rect x="180.0" y="192.6" width="16.1" height="8.4"/></g>
+<rect class="vol" x="180.0" y="478.5" width="16.1" height="17.5"/>
+<text class="ax" x="188.1" y="514" text-anchor="middle">09:35</text>
+<g class="c up"><title>09:40  O 188.44 H 189.32 L 188.4 C 189.04  Vol 1,564,098</title><line x1="217.5" x2="217.5" y1="116.1" y2="212.5"/><rect x="209.4" y="145.5" width="16.1" height="62.8"/></g>
+<rect class="vol" x="209.4" y="462.4" width="16.1" height="33.6"/>
+<g class="c up"><title>09:45  O 189.06 H 189.24 L 188.65 C 189.07  Vol 1,195,621</title><line x1="246.8" x2="246.8" y1="124.5" y2="186.3"/><rect x="238.8" y="142.3" width="16.1" height="1.5"/></g>
+<rect class="vol" x="238.8" y="470.3" width="16.1" height="25.7"/>
+<g class="c dn"><title>09:50  O 189.05 H 189.15 L 188.69 C 188.96  Vol 802,277</title><line x1="276.2" x2="276.2" y1="133.9" y2="182.1"/><rect x="268.1" y="144.4" width="16.1" height="9.4"/></g>
+<rect class="vol" x="268.1" y="478.8" width="16.1" height="17.2"/>
+<g class="c dn"><title>09:55  O 188.99 H 189.05 L 188.66 C 188.95  Vol 545,059</title><line x1="305.6" x2="305.6" y1="144.4" y2="185.2"/><rect x="297.5" y="150.7" width="16.1" height="4.2"/></g>
+<rect class="vol" x="297.5" y="484.3" width="16.1" height="11.7"/>
+<text class="ax" x="305.6" y="514" text-anchor="middle">09:55</text>
+<g class="c up"><title>10:00  O 188.96 H 189.44 L 188.76 C 188.97  Vol 1,046,704</title><line x1="334.9" x2="334.9" y1="103.6" y2="174.8"/><rect x="326.8" y="152.8" width="16.1" height="1.5"/></g>
+<rect class="vol" x="326.8" y="473.5" width="16.1" height="22.5"/>
+<g class="c dn"><title>10:05  O 188.96 H 189.19 L 188.74 C 188.94  Vol 536,595</title><line x1="364.3" x2="364.3" y1="129.8" y2="176.9"/><rect x="356.2" y="153.8" width="16.1" height="2.1"/></g>
+<rect class="vol" x="356.2" y="484.5" width="16.1" height="11.5"/>
+<g class="c up"><title>10:10  O 188.97 H 189.19 L 188.64 C 189.19  Vol 753,595</title><line x1="393.6" x2="393.6" y1="129.8" y2="187.3"/><rect x="385.6" y="129.8" width="16.1" height="23.0"/></g>
+<rect class="vol" x="385.6" y="479.8" width="16.1" height="16.2"/>
+<g class="c dn"><title>10:15  O 189.15 H 189.33 L 188.87 C 188.94  Vol 669,933</title><line x1="423.0" x2="423.0" y1="115.1" y2="163.3"/><rect x="414.9" y="133.9" width="16.1" height="22.0"/></g>
+<rect class="vol" x="414.9" y="481.6" width="16.1" height="14.4"/>
+<text class="ax" x="423.0" y="514" text-anchor="middle">10:15</text>
+<g class="c up"><title>10:20  O 188.89 H 189.35 L 188.88 C 189.21  Vol 602,678</title><line x1="452.4" x2="452.4" y1="113.0" y2="162.2"/><rect x="444.3" y="127.7" width="16.1" height="33.5"/></g>
+<rect class="vol" x="444.3" y="483.1" width="16.1" height="12.9"/>
+<g class="c up"><title>10:25  O 189.24 H 189.5 L 189.14 C 189.34  Vol 561,023</title><line x1="481.7" x2="481.7" y1="97.3" y2="135.0"/><rect x="473.6" y="114.0" width="16.1" height="10.5"/></g>
+<rect class="vol" x="473.6" y="484.0" width="16.1" height="12.0"/>
+<g class="c up"><title>10:30  O 189.3 H 189.7 L 189 C 189.5  Vol 755,555</title><line x1="511.1" x2="511.1" y1="76.4" y2="149.6"/><rect x="503.0" y="97.3" width="16.1" height="20.9"/></g>
+<rect class="vol" x="503.0" y="479.8" width="16.1" height="16.2"/>
+<g class="c dn"><title>10:35  O 189.55 H 189.75 L 189.34 C 189.48  Vol 461,594</title><line x1="540.4" x2="540.4" y1="71.1" y2="114.0"/><rect x="532.4" y="92.1" width="16.1" height="7.3"/></g>
+<rect class="vol" x="532.4" y="486.1" width="16.1" height="9.9"/>
+<text class="ax" x="540.4" y="514" text-anchor="middle">10:35</text>
+<g class="c dn"><title>10:40  O 189.42 H 189.49 L 189.1 C 189.32  Vol 385,239</title><line x1="569.8" x2="569.8" y1="98.3" y2="139.2"/><rect x="561.7" y="105.7" width="16.1" height="10.5"/></g>
+<rect class="vol" x="561.7" y="487.7" width="16.1" height="8.3"/>
+<g class="c dn"><title>10:45  O 189.32 H 189.35 L 189 C 189.25  Vol 444,904</title><line x1="599.2" x2="599.2" y1="113.0" y2="149.6"/><rect x="591.1" y="116.1" width="16.1" height="7.3"/></g>
+<rect class="vol" x="591.1" y="486.5" width="16.1" height="9.5"/>
+<g class="c dn"><title>10:50  O 189.25 H 189.27 L 189.01 C 189.1  Vol 302,372</title><line x1="628.5" x2="628.5" y1="121.4" y2="148.6"/><rect x="620.4" y="123.5" width="16.1" height="15.7"/></g>
+<rect class="vol" x="620.4" y="489.5" width="16.1" height="6.5"/>
+<g class="c dn"><title>10:55  O 189.1 H 189.18 L 188.81 C 188.97  Vol 373,852</title><line x1="657.9" x2="657.9" y1="130.8" y2="169.5"/><rect x="649.8" y="139.2" width="16.1" height="13.6"/></g>
+<rect class="vol" x="649.8" y="488.0" width="16.1" height="8.0"/>
+<text class="ax" x="657.9" y="514" text-anchor="middle">10:55</text>
+<g class="c dn"><title>11:00  O 188.97 H 189.2 L 188.92 C 188.96  Vol 264,730</title><line x1="687.2" x2="687.2" y1="128.7" y2="158.0"/><rect x="679.2" y="152.8" width="16.1" height="1.5"/></g>
+<rect class="vol" x="679.2" y="490.3" width="16.1" height="5.7"/>
+<g class="c dn"><title>11:05  O 189.02 H 189.03 L 188.8 C 188.85  Vol 325,944</title><line x1="716.6" x2="716.6" y1="146.5" y2="170.6"/><rect x="708.5" y="147.6" width="16.1" height="17.8"/></g>
+<rect class="vol" x="708.5" y="489.0" width="16.1" height="7.0"/>
+<g class="c up"><title>11:10  O 188.83 H 188.9 L 188.33 C 188.83  Vol 588,134</title><line x1="746.0" x2="746.0" y1="160.1" y2="219.8"/><rect x="737.9" y="167.4" width="16.1" height="1.5"/></g>
+<rect class="vol" x="737.9" y="483.4" width="16.1" height="12.6"/>
+<g class="c up"><title>11:15  O 188.83 H 188.83 L 188.83 C 188.83  Vol 60</title><line x1="775.3" x2="775.3" y1="167.4" y2="167.4"/><rect x="767.2" y="167.4" width="16.1" height="1.5"/></g>
+<rect class="vol" x="767.2" y="496.0" width="16.1" height="0.0"/>
+<text class="ax" x="775.3" y="514" text-anchor="middle">11:15</text>
+<text class="ax" x="56" y="432">Volume (bars)</text>
+</svg>
+<table><caption style="text-align:left;color:var(--ink2)">Plan: wait for a support retest (MIS, 26 shares, long only)</caption>
+<tr><th>Entry</th><th>Stop</th><th>Target</th><th>Net if target</th><th>Net if stop</th></tr>
+<tr><td>188.0</td><td>187.2</td><td>189.5</td><td>+33.79</td><td>-25.97</td></tr></table>
+</body></html>

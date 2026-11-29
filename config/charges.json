@@ -1,0 +1,10 @@
+{
+  "_note": "Zerodha equity charges as percent unless stated. UNVERIFIED snapshot: confirm against https://zerodha.com/charge-list before relying on it; rates change by regulator/exchange circular.",
+  "verified": false,
+  "cnc": {"brokerage_pct": 0, "brokerage_cap": 0, "stt_buy_pct": 0.1, "stt_sell_pct": 0.1, "stamp_buy_pct": 0.015},
+  "mis": {"brokerage_pct": 0.03, "brokerage_cap": 20, "stt_buy_pct": 0, "stt_sell_pct": 0.025, "stamp_buy_pct": 0.003},
+  "exchange_txn_pct": {"NSE": 0.00297, "BSE": 0.00375},
+  "sebi_pct": 0.0001,
+  "gst_pct": 18,
+  "dp_charge_per_scrip_sell": 15.34
+}

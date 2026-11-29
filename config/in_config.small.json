@@ -1,0 +1,18 @@
+{
+  "currency": "INR",
+  "exchanges": ["NSE"],
+  "capital_inr": 1000,
+  "cash_buffer_pct": 2,
+  "max_position_pct": 95,
+  "max_order_inr": 1000,
+  "min_order_inr": 500,
+  "max_qty_per_order": 100,
+  "max_orders_per_day": 2,
+  "risk_per_trade_pct": 5.0,
+  "tick_size": 0.05,
+  "allowed_products": ["CNC"],
+  "allow_market_orders": false,
+  "allow_short": false,
+  "blocked": [],
+  "live_trading_enabled": false
+}

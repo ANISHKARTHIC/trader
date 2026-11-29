@@ -1,0 +1,28 @@
+{
+ "as_of": "2026-11-20",
+ "note": "Levels are from daily/intraday candles on as_of date only. Re-validate on a new day before use. Intraday MIS, long only.",
+ "stocks": [
+  {
+   "symbol": "NHPC",
+   "entry": 76.25,
+   "stop": 75.95,
+   "t1": 76.75,
+   "t2": 77.0,
+   "qty": 12,
+   "tick": 0.01,
+   "trigger": "pullback to 76.20-76.25 (old resistance 76.28/76.35, VWAP 75.96 below), then 5-min close above 76.25; no entries after 14:00",
+   "avoid": false
+  },
+  {
+   "symbol": "IOB",
+   "entry": 31.4,
+   "stop": 31.1,
+   "t1": 31.55,
+   "t2": 31.7,
+   "qty": 12,
+   "tick": 0.01,
+   "trigger": "watch only: needs 5-min close above day high 31.40 with volume; range-bound 31.0-31.4",
+   "avoid": false
+  }
+ ]
+}

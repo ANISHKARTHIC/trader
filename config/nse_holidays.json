@@ -1,0 +1,5 @@
+{
+  "_note": "UNVERIFIED: fill from the official NSE trading-holiday circular (nseindia.com > Resources > Exchange Communication > Holidays) each year. Weekends are always closed. Until dates are added, is_trading_day only knows weekends and warns.",
+  "verified": false,
+  "holidays": []
+}

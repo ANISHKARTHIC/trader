@@ -1,0 +1,8 @@
+.env*
+trader/state/
+trader/portfolio.json
+backup-original-*/
+__pycache__/
+.claude/settings.local.json
+.claude/scheduled_tasks.lock
+.venv/
